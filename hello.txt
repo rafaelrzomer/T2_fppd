@@ -1,0 +1,4 @@
+host=atlantica04 pid=2052478 rank=2 size=4
+host=atlantica03 pid=2392706 rank=0 size=4
+host=atlantica04 pid=2052479 rank=3 size=4
+host=atlantica03 pid=2392707 rank=1 size=4
