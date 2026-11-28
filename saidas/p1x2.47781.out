@@ -1,0 +1,159 @@
+Verificando ambiente...
+
+--- Go ---
+go version go1.23.2 linux/amd64
+
+--- OpenMPI ---
+mpirun (Open MPI) 4.1.1
+
+Report bugs to http://www.open-mpi.org/community/help/
+
+--- pkg-config (ompi) ---
+CFLAGS: -pthread -I/LADAPPs/OpenMPI/openmpi-4.1.1/include -I/LADAPPs/OpenMPI/openmpi-4.1.1/include/openmpi -I/LADAPPs/OpenMPI/openmpi-4.1.1/include/openmpi/opal/mca/event/libevent2022/libevent -I/LADAPPs/OpenMPI/openmpi-4.1.1/include/openmpi/opal/mca/event/libevent2022/libevent/include
+LIBS:   -L/LADAPPs/OpenMPI/openmpi-4.1.1/lib -Wl,-rpath -Wl,/LADAPPs/OpenMPI/openmpi-4.1.1/lib -Wl,--enable-new-dtags -lmpi
+
+Ambiente configurado.
+Início: Sat Nov 28 00:36:21 -03 2026
+Job:    47781
+Nós:    atlantica07
+== Repetição 1
+Paralela MPI: N=5000, processos=2, host=atlantica07
+Tempo de geração: 0.663 s
+Tempo de coleta:  0.138 s
+Tempo total:      129.661 s
+Tempos por processo:
+  rank 0: distribuição 0.168 s; cálculo 128.603 s
+  rank 1: distribuição 0.831 s; cálculo 128.012 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 2
+Paralela MPI: N=5000, processos=2, host=atlantica07
+Tempo de geração: 0.662 s
+Tempo de coleta:  0.138 s
+Tempo total:      129.757 s
+Tempos por processo:
+  rank 0: distribuição 0.167 s; cálculo 128.703 s
+  rank 1: distribuição 0.829 s; cálculo 128.186 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 3
+Paralela MPI: N=5000, processos=2, host=atlantica07
+Tempo de geração: 0.656 s
+Tempo de coleta:  0.139 s
+Tempo total:      129.846 s
+Tempos por processo:
+  rank 0: distribuição 0.167 s; cálculo 128.790 s
+  rank 1: distribuição 0.823 s; cálculo 128.313 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 4
+Paralela MPI: N=5000, processos=2, host=atlantica07
+Tempo de geração: 0.658 s
+Tempo de coleta:  0.139 s
+Tempo total:      129.519 s
+Tempos por processo:
+  rank 0: distribuição 0.169 s; cálculo 128.459 s
+  rank 1: distribuição 0.826 s; cálculo 128.063 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 5
+Paralela MPI: N=5000, processos=2, host=atlantica07
+Tempo de geração: 0.658 s
+Tempo de coleta:  0.136 s
+Tempo total:      129.572 s
+Tempos por processo:
+  rank 0: distribuição 0.167 s; cálculo 128.524 s
+  rank 1: distribuição 0.825 s; cálculo 127.864 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 6
+Paralela MPI: N=5000, processos=2, host=atlantica07
+Tempo de geração: 0.663 s
+Tempo de coleta:  0.137 s
+Tempo total:      129.768 s
+Tempos por processo:
+  rank 0: distribuição 0.194 s; cálculo 128.680 s
+  rank 1: distribuição 0.857 s; cálculo 128.140 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 7
+Paralela MPI: N=5000, processos=2, host=atlantica07
+Tempo de geração: 0.655 s
+Tempo de coleta:  0.140 s
+Tempo total:      129.573 s
+Tempos por processo:
+  rank 0: distribuição 0.194 s; cálculo 128.496 s
+  rank 1: distribuição 0.849 s; cálculo 128.090 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 8
+Paralela MPI: N=5000, processos=2, host=atlantica07
+Tempo de geração: 0.656 s
+Tempo de coleta:  0.138 s
+Tempo total:      129.588 s
+Tempos por processo:
+  rank 0: distribuição 0.194 s; cálculo 128.515 s
+  rank 1: distribuição 0.850 s; cálculo 128.031 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 9
+Paralela MPI: N=5000, processos=2, host=atlantica07
+Tempo de geração: 0.655 s
+Tempo de coleta:  0.137 s
+Tempo total:      129.453 s
+Tempos por processo:
+  rank 0: distribuição 0.169 s; cálculo 128.404 s
+  rank 1: distribuição 0.824 s; cálculo 127.923 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 10
+Paralela MPI: N=5000, processos=2, host=atlantica07
+Tempo de geração: 0.657 s
+Tempo de coleta:  0.139 s
+Tempo total:      129.442 s
+Tempos por processo:
+  rank 0: distribuição 0.194 s; cálculo 128.364 s
+  rank 1: distribuição 0.850 s; cálculo 127.909 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+Fim:    Sat Nov 28 00:57:59 -03 2026

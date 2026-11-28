@@ -12,7 +12,6 @@
 *.test
 
 # Code coverage profiles and other test artifacts
-*.out
 coverage.html
 coverage.txt
 coverage.xml
