@@ -1,7 +1,7 @@
 #!/bin/bash
 #SBATCH -J t2-teste
 #SBATCH -N 1
-#SBATCH -n 2
+#SBATCH -n 3
 #SBATCH --exclusive
 #SBATCH -t 00:05:00
 #SBATCH -o %x.%j.out
@@ -16,6 +16,6 @@ echo "== Sequencial"
 ../sequencial/sequencial -n 10
 
 echo "== Paralelo MPI"
-mpirun -np 2 ./paralelo -n 10
+mpirun -np 3 ./paralelo -n 10
 
 echo "Fim:    $(date)"

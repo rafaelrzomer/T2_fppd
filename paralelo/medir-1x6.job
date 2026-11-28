@@ -1,0 +1,22 @@
+#!/bin/bash
+#SBATCH -J p1x6
+#SBATCH -N 1
+#SBATCH -n 6
+#SBATCH --ntasks-per-node=6
+#SBATCH --exclusive
+#SBATCH -t 01:00:00
+#SBATCH -o %x.%j.out
+
+cd "$SLURM_SUBMIT_DIR"
+source ~/lad-go-mpi/setup.sh
+
+echo "Início: $(date)"
+echo "Job:    $SLURM_JOB_ID"
+echo "Nós:    $SLURM_JOB_NODELIST"
+
+for r in $(seq 1 10); do
+  echo "== Repetição $r"
+  mpirun -np 6 ./paralelo
+done
+
+echo "Fim:    $(date)"
