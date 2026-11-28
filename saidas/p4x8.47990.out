@@ -1,0 +1,459 @@
+Verificando ambiente...
+
+--- Go ---
+go version go1.23.2 linux/amd64
+
+--- OpenMPI ---
+mpirun (Open MPI) 4.1.1
+
+Report bugs to http://www.open-mpi.org/community/help/
+
+--- pkg-config (ompi) ---
+CFLAGS: -pthread -I/LADAPPs/OpenMPI/openmpi-4.1.1/include -I/LADAPPs/OpenMPI/openmpi-4.1.1/include/openmpi -I/LADAPPs/OpenMPI/openmpi-4.1.1/include/openmpi/opal/mca/event/libevent2022/libevent -I/LADAPPs/OpenMPI/openmpi-4.1.1/include/openmpi/opal/mca/event/libevent2022/libevent/include
+LIBS:   -L/LADAPPs/OpenMPI/openmpi-4.1.1/lib -Wl,-rpath -Wl,/LADAPPs/OpenMPI/openmpi-4.1.1/lib -Wl,--enable-new-dtags -lmpi
+
+Ambiente configurado.
+Início: Sat Nov 28 17:10:33 -03 2026
+Job:    47990
+Nós:    atlantica[03-06]
+== Repetição 1
+Paralela MPI: N=5000, processos=32, host=atlantica03
+Tempo de geração: 0.700 s
+Tempo de coleta:  1.510 s
+Tempo total:      31.740 s
+Tempos por processo:
+  rank 0: distribuição 14.289 s; cálculo 15.235 s
+  rank 1: distribuição 14.558 s; cálculo 15.408 s
+  rank 2: distribuição 14.562 s; cálculo 15.139 s
+  rank 3: distribuição 14.576 s; cálculo 15.590 s
+  rank 4: distribuição 14.583 s; cálculo 15.577 s
+  rank 5: distribuição 14.590 s; cálculo 15.494 s
+  rank 6: distribuição 14.596 s; cálculo 15.544 s
+  rank 7: distribuição 14.612 s; cálculo 15.616 s
+  rank 8: distribuição 14.633 s; cálculo 15.299 s
+  rank 9: distribuição 14.650 s; cálculo 15.367 s
+  rank 10: distribuição 14.668 s; cálculo 15.295 s
+  rank 11: distribuição 14.687 s; cálculo 15.457 s
+  rank 12: distribuição 14.705 s; cálculo 15.381 s
+  rank 13: distribuição 14.718 s; cálculo 15.417 s
+  rank 14: distribuição 14.730 s; cálculo 15.294 s
+  rank 15: distribuição 14.750 s; cálculo 15.385 s
+  rank 16: distribuição 14.759 s; cálculo 15.350 s
+  rank 17: distribuição 14.768 s; cálculo 15.299 s
+  rank 18: distribuição 14.783 s; cálculo 15.376 s
+  rank 19: distribuição 14.789 s; cálculo 15.363 s
+  rank 20: distribuição 14.805 s; cálculo 15.467 s
+  rank 21: distribuição 14.818 s; cálculo 15.354 s
+  rank 22: distribuição 14.829 s; cálculo 15.369 s
+  rank 23: distribuição 14.842 s; cálculo 15.349 s
+  rank 24: distribuição 14.886 s; cálculo 15.456 s
+  rank 25: distribuição 14.911 s; cálculo 15.512 s
+  rank 26: distribuição 14.936 s; cálculo 15.333 s
+  rank 27: distribuição 14.956 s; cálculo 15.453 s
+  rank 28: distribuição 14.970 s; cálculo 15.260 s
+  rank 29: distribuição 14.978 s; cálculo 15.443 s
+  rank 30: distribuição 15.016 s; cálculo 15.274 s
+  rank 31: distribuição 15.024 s; cálculo 15.401 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 2
+Paralela MPI: N=5000, processos=32, host=atlantica03
+Tempo de geração: 0.696 s
+Tempo de coleta:  1.502 s
+Tempo total:      31.748 s
+Tempos por processo:
+  rank 0: distribuição 14.321 s; cálculo 15.223 s
+  rank 1: distribuição 14.581 s; cálculo 15.355 s
+  rank 2: distribuição 14.586 s; cálculo 15.472 s
+  rank 3: distribuição 14.600 s; cálculo 15.420 s
+  rank 4: distribuição 14.605 s; cálculo 15.423 s
+  rank 5: distribuição 14.612 s; cálculo 15.573 s
+  rank 6: distribuição 14.618 s; cálculo 15.535 s
+  rank 7: distribuição 14.638 s; cálculo 15.592 s
+  rank 8: distribuição 14.658 s; cálculo 15.323 s
+  rank 9: distribuição 14.672 s; cálculo 15.439 s
+  rank 10: distribuição 14.695 s; cálculo 15.374 s
+  rank 11: distribuição 14.705 s; cálculo 15.457 s
+  rank 12: distribuição 14.729 s; cálculo 15.360 s
+  rank 13: distribuição 14.736 s; cálculo 15.434 s
+  rank 14: distribuição 14.750 s; cálculo 15.341 s
+  rank 15: distribuição 14.768 s; cálculo 15.387 s
+  rank 16: distribuição 14.779 s; cálculo 15.413 s
+  rank 17: distribuição 14.796 s; cálculo 15.375 s
+  rank 18: distribuição 14.805 s; cálculo 15.487 s
+  rank 19: distribuição 14.820 s; cálculo 15.286 s
+  rank 20: distribuição 14.831 s; cálculo 15.397 s
+  rank 21: distribuição 14.843 s; cálculo 15.365 s
+  rank 22: distribuição 14.851 s; cálculo 15.398 s
+  rank 23: distribuição 14.863 s; cálculo 15.352 s
+  rank 24: distribuição 14.881 s; cálculo 15.382 s
+  rank 25: distribuição 14.906 s; cálculo 15.443 s
+  rank 26: distribuição 14.940 s; cálculo 15.396 s
+  rank 27: distribuição 14.955 s; cálculo 15.375 s
+  rank 28: distribuição 14.979 s; cálculo 15.371 s
+  rank 29: distribuição 15.004 s; cálculo 15.383 s
+  rank 30: distribuição 15.045 s; cálculo 15.150 s
+  rank 31: distribuição 15.052 s; cálculo 15.360 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 3
+Paralela MPI: N=5000, processos=32, host=atlantica03
+Tempo de geração: 0.701 s
+Tempo de coleta:  1.511 s
+Tempo total:      31.766 s
+Tempos por processo:
+  rank 0: distribuição 14.339 s; cálculo 15.209 s
+  rank 1: distribuição 14.581 s; cálculo 15.632 s
+  rank 2: distribuição 14.587 s; cálculo 15.506 s
+  rank 3: distribuição 14.601 s; cálculo 15.622 s
+  rank 4: distribuição 14.607 s; cálculo 15.456 s
+  rank 5: distribuição 14.622 s; cálculo 15.552 s
+  rank 6: distribuição 14.628 s; cálculo 15.542 s
+  rank 7: distribuição 14.649 s; cálculo 15.585 s
+  rank 8: distribuição 14.671 s; cálculo 15.436 s
+  rank 9: distribuição 14.689 s; cálculo 15.443 s
+  rank 10: distribuição 14.708 s; cálculo 15.386 s
+  rank 11: distribuição 14.723 s; cálculo 15.465 s
+  rank 12: distribuição 14.734 s; cálculo 15.299 s
+  rank 13: distribuição 14.756 s; cálculo 15.358 s
+  rank 14: distribuição 14.768 s; cálculo 15.314 s
+  rank 15: distribuição 14.784 s; cálculo 15.411 s
+  rank 16: distribuição 14.789 s; cálculo 15.397 s
+  rank 17: distribuição 14.800 s; cálculo 15.365 s
+  rank 18: distribuição 14.814 s; cálculo 15.485 s
+  rank 19: distribuição 14.821 s; cálculo 15.387 s
+  rank 20: distribuição 14.840 s; cálculo 15.403 s
+  rank 21: distribuição 14.846 s; cálculo 15.366 s
+  rank 22: distribuição 14.863 s; cálculo 15.404 s
+  rank 23: distribuição 14.873 s; cálculo 15.335 s
+  rank 24: distribuição 14.890 s; cálculo 15.231 s
+  rank 25: distribuição 14.921 s; cálculo 15.439 s
+  rank 26: distribuição 14.948 s; cálculo 15.290 s
+  rank 27: distribuição 14.965 s; cálculo 15.347 s
+  rank 28: distribuição 14.998 s; cálculo 15.323 s
+  rank 29: distribuição 15.023 s; cálculo 15.429 s
+  rank 30: distribuição 15.042 s; cálculo 15.290 s
+  rank 31: distribuição 15.063 s; cálculo 15.302 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 4
+Paralela MPI: N=5000, processos=32, host=atlantica03
+Tempo de geração: 0.688 s
+Tempo de coleta:  1.514 s
+Tempo total:      31.755 s
+Tempos por processo:
+  rank 0: distribuição 14.322 s; cálculo 15.224 s
+  rank 1: distribuição 14.570 s; cálculo 15.481 s
+  rank 2: distribuição 14.575 s; cálculo 15.271 s
+  rank 3: distribuição 14.589 s; cálculo 15.585 s
+  rank 4: distribuição 14.594 s; cálculo 15.562 s
+  rank 5: distribuição 14.609 s; cálculo 15.513 s
+  rank 6: distribuição 14.615 s; cálculo 15.525 s
+  rank 7: distribuição 14.622 s; cálculo 15.595 s
+  rank 8: distribuição 14.646 s; cálculo 15.459 s
+  rank 9: distribuição 14.658 s; cálculo 15.435 s
+  rank 10: distribuição 14.676 s; cálculo 15.365 s
+  rank 11: distribuição 14.693 s; cálculo 15.454 s
+  rank 12: distribuição 14.709 s; cálculo 15.381 s
+  rank 13: distribuição 14.729 s; cálculo 15.372 s
+  rank 14: distribuição 14.739 s; cálculo 15.343 s
+  rank 15: distribuição 14.753 s; cálculo 15.379 s
+  rank 16: distribuição 14.769 s; cálculo 15.484 s
+  rank 17: distribuição 14.783 s; cálculo 15.233 s
+  rank 18: distribuição 14.789 s; cálculo 15.293 s
+  rank 19: distribuição 14.800 s; cálculo 15.319 s
+  rank 20: distribuição 14.819 s; cálculo 15.369 s
+  rank 21: distribuição 14.832 s; cálculo 15.319 s
+  rank 22: distribuição 14.848 s; cálculo 15.424 s
+  rank 23: distribuição 14.854 s; cálculo 15.355 s
+  rank 24: distribuição 14.898 s; cálculo 15.400 s
+  rank 25: distribuição 14.908 s; cálculo 15.493 s
+  rank 26: distribuição 14.930 s; cálculo 15.403 s
+  rank 27: distribuição 14.955 s; cálculo 15.470 s
+  rank 28: distribuição 14.978 s; cálculo 15.289 s
+  rank 29: distribuição 14.998 s; cálculo 15.336 s
+  rank 30: distribuição 15.012 s; cálculo 15.310 s
+  rank 31: distribuição 15.033 s; cálculo 15.386 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 5
+Paralela MPI: N=5000, processos=32, host=atlantica03
+Tempo de geração: 0.691 s
+Tempo de coleta:  1.647 s
+Tempo total:      31.930 s
+Tempos por processo:
+  rank 0: distribuição 14.328 s; cálculo 15.258 s
+  rank 1: distribuição 14.572 s; cálculo 15.497 s
+  rank 2: distribuição 14.577 s; cálculo 15.456 s
+  rank 3: distribuição 14.591 s; cálculo 15.510 s
+  rank 4: distribuição 14.596 s; cálculo 15.461 s
+  rank 5: distribuição 14.611 s; cálculo 15.536 s
+  rank 6: distribuição 14.617 s; cálculo 15.441 s
+  rank 7: distribuição 14.625 s; cálculo 15.599 s
+  rank 8: distribuição 14.647 s; cálculo 15.353 s
+  rank 9: distribuição 14.671 s; cálculo 15.457 s
+  rank 10: distribuição 14.695 s; cálculo 15.359 s
+  rank 11: distribuição 14.707 s; cálculo 15.379 s
+  rank 12: distribuição 14.712 s; cálculo 15.396 s
+  rank 13: distribuição 14.754 s; cálculo 15.424 s
+  rank 14: distribuição 14.755 s; cálculo 15.316 s
+  rank 15: distribuição 14.755 s; cálculo 15.369 s
+  rank 16: distribuição 14.778 s; cálculo 15.501 s
+  rank 17: distribuição 14.784 s; cálculo 15.268 s
+  rank 18: distribuição 14.810 s; cálculo 15.420 s
+  rank 19: distribuição 14.816 s; cálculo 15.327 s
+  rank 20: distribuição 14.819 s; cálculo 15.421 s
+  rank 21: distribuição 14.831 s; cálculo 15.289 s
+  rank 22: distribuição 14.842 s; cálculo 15.337 s
+  rank 23: distribuição 14.856 s; cálculo 15.371 s
+  rank 24: distribuição 14.902 s; cálculo 15.418 s
+  rank 25: distribuição 14.911 s; cálculo 15.254 s
+  rank 26: distribuição 14.922 s; cálculo 15.306 s
+  rank 27: distribuição 14.953 s; cálculo 15.489 s
+  rank 28: distribuição 14.975 s; cálculo 15.390 s
+  rank 29: distribuição 14.998 s; cálculo 15.421 s
+  rank 30: distribuição 15.018 s; cálculo 15.296 s
+  rank 31: distribuição 15.033 s; cálculo 15.375 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 6
+Paralela MPI: N=5000, processos=32, host=atlantica03
+Tempo de geração: 0.698 s
+Tempo de coleta:  1.523 s
+Tempo total:      31.749 s
+Tempos por processo:
+  rank 0: distribuição 14.304 s; cálculo 15.218 s
+  rank 1: distribuição 14.570 s; cálculo 15.432 s
+  rank 2: distribuição 14.575 s; cálculo 15.470 s
+  rank 3: distribuição 14.588 s; cálculo 15.617 s
+  rank 4: distribuição 14.595 s; cálculo 15.565 s
+  rank 5: distribuição 14.602 s; cálculo 15.610 s
+  rank 6: distribuição 14.608 s; cálculo 15.588 s
+  rank 7: distribuição 14.625 s; cálculo 15.570 s
+  rank 8: distribuição 14.647 s; cálculo 15.390 s
+  rank 9: distribuição 14.670 s; cálculo 15.542 s
+  rank 10: distribuição 14.680 s; cálculo 15.348 s
+  rank 11: distribuição 14.695 s; cálculo 15.446 s
+  rank 12: distribuição 14.712 s; cálculo 15.281 s
+  rank 13: distribuição 14.726 s; cálculo 15.394 s
+  rank 14: distribuição 14.741 s; cálculo 15.382 s
+  rank 15: distribuição 14.752 s; cálculo 15.387 s
+  rank 16: distribuição 14.767 s; cálculo 15.410 s
+  rank 17: distribuição 14.789 s; cálculo 15.296 s
+  rank 18: distribuição 14.800 s; cálculo 15.378 s
+  rank 19: distribuição 14.810 s; cálculo 15.363 s
+  rank 20: distribuição 14.825 s; cálculo 15.440 s
+  rank 21: distribuição 14.834 s; cálculo 15.375 s
+  rank 22: distribuição 14.847 s; cálculo 15.409 s
+  rank 23: distribuição 14.853 s; cálculo 15.287 s
+  rank 24: distribuição 14.872 s; cálculo 15.255 s
+  rank 25: distribuição 14.893 s; cálculo 15.377 s
+  rank 26: distribuição 14.917 s; cálculo 15.310 s
+  rank 27: distribuição 14.949 s; cálculo 15.480 s
+  rank 28: distribuição 14.965 s; cálculo 15.367 s
+  rank 29: distribuição 14.990 s; cálculo 15.382 s
+  rank 30: distribuição 15.035 s; cálculo 15.247 s
+  rank 31: distribuição 15.038 s; cálculo 15.403 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 7
+Paralela MPI: N=5000, processos=32, host=atlantica03
+Tempo de geração: 0.710 s
+Tempo de coleta:  1.518 s
+Tempo total:      31.750 s
+Tempos por processo:
+  rank 0: distribuição 14.315 s; cálculo 15.201 s
+  rank 1: distribuição 14.568 s; cálculo 15.417 s
+  rank 2: distribuição 14.573 s; cálculo 15.293 s
+  rank 3: distribuição 14.587 s; cálculo 15.464 s
+  rank 4: distribuição 14.594 s; cálculo 15.551 s
+  rank 5: distribuição 14.610 s; cálculo 15.528 s
+  rank 6: distribuição 14.618 s; cálculo 15.459 s
+  rank 7: distribuição 14.636 s; cálculo 15.586 s
+  rank 8: distribuição 14.657 s; cálculo 15.364 s
+  rank 9: distribuição 14.674 s; cálculo 15.388 s
+  rank 10: distribuição 14.688 s; cálculo 15.258 s
+  rank 11: distribuição 14.709 s; cálculo 15.434 s
+  rank 12: distribuição 14.716 s; cálculo 15.334 s
+  rank 13: distribuição 14.733 s; cálculo 15.414 s
+  rank 14: distribuição 14.756 s; cálculo 15.378 s
+  rank 15: distribuição 14.757 s; cálculo 15.411 s
+  rank 16: distribuição 14.775 s; cálculo 15.333 s
+  rank 17: distribuição 14.789 s; cálculo 15.395 s
+  rank 18: distribuição 14.806 s; cálculo 15.424 s
+  rank 19: distribuição 14.818 s; cálculo 15.345 s
+  rank 20: distribuição 14.831 s; cálculo 15.474 s
+  rank 21: distribuição 14.842 s; cálculo 15.346 s
+  rank 22: distribuição 14.851 s; cálculo 15.411 s
+  rank 23: distribuição 14.863 s; cálculo 15.332 s
+  rank 24: distribuição 14.878 s; cálculo 15.308 s
+  rank 25: distribuição 14.909 s; cálculo 15.463 s
+  rank 26: distribuição 14.930 s; cálculo 15.247 s
+  rank 27: distribuição 14.951 s; cálculo 15.431 s
+  rank 28: distribuição 14.983 s; cálculo 15.303 s
+  rank 29: distribuição 15.001 s; cálculo 15.407 s
+  rank 30: distribuição 15.031 s; cálculo 15.325 s
+  rank 31: distribuição 15.048 s; cálculo 15.393 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 8
+Paralela MPI: N=5000, processos=32, host=atlantica03
+Tempo de geração: 0.699 s
+Tempo de coleta:  1.514 s
+Tempo total:      31.748 s
+Tempos por processo:
+  rank 0: distribuição 14.327 s; cálculo 15.202 s
+  rank 1: distribuição 14.584 s; cálculo 15.611 s
+  rank 2: distribuição 14.589 s; cálculo 15.291 s
+  rank 3: distribuição 14.602 s; cálculo 15.459 s
+  rank 4: distribuição 14.609 s; cálculo 15.609 s
+  rank 5: distribuição 14.624 s; cálculo 15.547 s
+  rank 6: distribuição 14.630 s; cálculo 15.355 s
+  rank 7: distribuição 14.636 s; cálculo 15.588 s
+  rank 8: distribuição 14.657 s; cálculo 15.367 s
+  rank 9: distribuição 14.677 s; cálculo 15.414 s
+  rank 10: distribuição 14.692 s; cálculo 15.404 s
+  rank 11: distribuição 14.711 s; cálculo 15.453 s
+  rank 12: distribuição 14.723 s; cálculo 15.360 s
+  rank 13: distribuição 14.741 s; cálculo 15.441 s
+  rank 14: distribuição 14.768 s; cálculo 15.314 s
+  rank 15: distribuição 14.772 s; cálculo 15.383 s
+  rank 16: distribuição 14.780 s; cálculo 15.331 s
+  rank 17: distribuição 14.794 s; cálculo 15.238 s
+  rank 18: distribuição 14.807 s; cálculo 15.432 s
+  rank 19: distribuição 14.814 s; cálculo 15.345 s
+  rank 20: distribuição 14.833 s; cálculo 15.420 s
+  rank 21: distribuição 14.841 s; cálculo 15.353 s
+  rank 22: distribuição 14.853 s; cálculo 15.436 s
+  rank 23: distribuição 14.864 s; cálculo 15.334 s
+  rank 24: distribuição 14.880 s; cálculo 15.309 s
+  rank 25: distribuição 14.905 s; cálculo 15.307 s
+  rank 26: distribuição 14.935 s; cálculo 15.241 s
+  rank 27: distribuição 14.966 s; cálculo 15.372 s
+  rank 28: distribuição 14.980 s; cálculo 15.318 s
+  rank 29: distribuição 15.015 s; cálculo 15.375 s
+  rank 30: distribuição 15.035 s; cálculo 15.320 s
+  rank 31: distribuição 15.051 s; cálculo 15.381 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 9
+Paralela MPI: N=5000, processos=32, host=atlantica03
+Tempo de geração: 0.700 s
+Tempo de coleta:  1.515 s
+Tempo total:      31.743 s
+Tempos por processo:
+  rank 0: distribuição 14.321 s; cálculo 15.200 s
+  rank 1: distribuição 14.576 s; cálculo 15.448 s
+  rank 2: distribuição 14.580 s; cálculo 15.366 s
+  rank 3: distribuição 14.598 s; cálculo 15.597 s
+  rank 4: distribuição 14.603 s; cálculo 15.585 s
+  rank 5: distribuição 14.622 s; cálculo 15.446 s
+  rank 6: distribuição 14.628 s; cálculo 15.452 s
+  rank 7: distribuição 14.636 s; cálculo 15.594 s
+  rank 8: distribuição 14.660 s; cálculo 15.450 s
+  rank 9: distribuição 14.676 s; cálculo 15.516 s
+  rank 10: distribuição 14.696 s; cálculo 15.364 s
+  rank 11: distribuição 14.709 s; cálculo 15.385 s
+  rank 12: distribuição 14.727 s; cálculo 15.337 s
+  rank 13: distribuição 14.742 s; cálculo 15.386 s
+  rank 14: distribuição 14.758 s; cálculo 15.335 s
+  rank 15: distribuição 14.767 s; cálculo 15.367 s
+  rank 16: distribuição 14.780 s; cálculo 15.491 s
+  rank 17: distribuição 14.794 s; cálculo 15.392 s
+  rank 18: distribuição 14.812 s; cálculo 15.420 s
+  rank 19: distribuição 14.823 s; cálculo 15.349 s
+  rank 20: distribuição 14.828 s; cálculo 15.417 s
+  rank 21: distribuição 14.850 s; cálculo 15.366 s
+  rank 22: distribuição 14.855 s; cálculo 15.376 s
+  rank 23: distribuição 14.867 s; cálculo 15.345 s
+  rank 24: distribuição 14.879 s; cálculo 15.391 s
+  rank 25: distribuição 14.913 s; cálculo 15.497 s
+  rank 26: distribuição 14.945 s; cálculo 15.333 s
+  rank 27: distribuição 14.966 s; cálculo 15.428 s
+  rank 28: distribuição 14.978 s; cálculo 15.383 s
+  rank 29: distribuição 15.010 s; cálculo 15.393 s
+  rank 30: distribuição 15.033 s; cálculo 15.167 s
+  rank 31: distribuição 15.049 s; cálculo 15.323 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 10
+Paralela MPI: N=5000, processos=32, host=atlantica03
+Tempo de geração: 0.686 s
+Tempo de coleta:  1.509 s
+Tempo total:      31.801 s
+Tempos por processo:
+  rank 0: distribuição 14.332 s; cálculo 15.267 s
+  rank 1: distribuição 14.567 s; cálculo 15.588 s
+  rank 2: distribuição 14.571 s; cálculo 15.394 s
+  rank 3: distribuição 14.585 s; cálculo 15.629 s
+  rank 4: distribuição 14.590 s; cálculo 15.501 s
+  rank 5: distribuição 14.605 s; cálculo 15.457 s
+  rank 6: distribuição 14.611 s; cálculo 15.378 s
+  rank 7: distribuição 14.629 s; cálculo 15.548 s
+  rank 8: distribuição 14.649 s; cálculo 15.438 s
+  rank 9: distribuição 14.666 s; cálculo 15.452 s
+  rank 10: distribuição 14.684 s; cálculo 15.323 s
+  rank 11: distribuição 14.700 s; cálculo 15.370 s
+  rank 12: distribuição 14.718 s; cálculo 15.361 s
+  rank 13: distribuição 14.732 s; cálculo 15.433 s
+  rank 14: distribuição 14.746 s; cálculo 15.338 s
+  rank 15: distribuição 14.760 s; cálculo 15.374 s
+  rank 16: distribuição 14.769 s; cálculo 15.352 s
+  rank 17: distribuição 14.793 s; cálculo 15.360 s
+  rank 18: distribuição 14.796 s; cálculo 15.395 s
+  rank 19: distribuição 14.812 s; cálculo 15.298 s
+  rank 20: distribuição 14.821 s; cálculo 15.400 s
+  rank 21: distribuição 14.836 s; cálculo 15.335 s
+  rank 22: distribuição 14.846 s; cálculo 15.446 s
+  rank 23: distribuição 14.856 s; cálculo 15.350 s
+  rank 24: distribuição 14.871 s; cálculo 15.461 s
+  rank 25: distribuição 14.895 s; cálculo 15.346 s
+  rank 26: distribuição 14.931 s; cálculo 15.292 s
+  rank 27: distribuição 14.951 s; cálculo 15.319 s
+  rank 28: distribuição 14.981 s; cálculo 15.223 s
+  rank 29: distribuição 15.007 s; cálculo 15.389 s
+  rank 30: distribuição 15.029 s; cálculo 15.280 s
+  rank 31: distribuição 15.045 s; cálculo 15.385 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+Fim:    Sat Nov 28 17:15:55 -03 2026
