@@ -1,4 +1,0 @@
-Comando para copiar docs do lad para o pc:
-
-scp atlantica:~/T2_fppd/PASTA/NOME_ARQUIVO ~/Documents/T2_fppd/saidas
-
